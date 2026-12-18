@@ -1,0 +1,11 @@
+services:
+  backend:
+    image: taezer8102/example-backend:latest
+    ports:
+      - "8080:8080"
+  frontend:
+    image: taezer8102/example-frontend:latest
+    ports:
+      - "5001:5001"
+    depends_on:
+      - backend
